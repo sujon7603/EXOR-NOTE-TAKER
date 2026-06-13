@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Note Taker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Quick Note Taker</h1>
+  <div id="app">
+    <div id="sidebar">
+      <button id="new-note">New Note</button>
+      <input type="text" id="search" placeholder="Search notes.....">
+      <select id="category-filter">
+        <option value="">All Categories</option>
+      </select>
+      <div id="note-list"></div>
+    </div>
+
+    <div id="editor">
+      <input type="text" id="note-title" placeholder="Note title.....">
+      <input type="text" id="note-category" placeholder="Category (e.g Work, Personal)....">
+      <div id="note" contenteditable="true" class="note-editor"></div>
+      <div id="toolbar">
+        <button id="save">Save Note</button>
+        <button id="delete">Delete Note</button>
+        <button id="save-as">Save As Note</button>
+        <button id="open-file">Open File</button>
+        <button id="export-pdf">Export as PDF</button>
+        <button id="font-increase">A+</button>
+        <button id="font-decrease">A-</button>
+        <button id="dark-mode-toggle">🌙Dark Mode</button>
+        <button id="bold-btn"><b>B</b></button>
+        <button id="italic-btn"><i>I</i></button>
+        <button id="underline-btn"><u>U</u></button>
+      </div>
+      <div id="save_status"></div>
+      <p id="word-count">Words: 0 | Characters: 0 </p>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+  <script src="renderer.js"></script>
+</body>
+
+</html>
