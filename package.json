@@ -12,9 +12,17 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "electron": "^42.0.1"
+    "electron": "^42.4.0"
   },
   "dependencies": {
     "pdfkit": "^0.19.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smsadatkabir/Final-Group-Project.git"
+  },
+  "bugs": {
+    "url": "https://github.com/smsadatkabir/Final-Group-Project/issues"
+  },
+  "homepage": "https://github.com/smsadatkabir/Final-Group-Project#readme"
 }
